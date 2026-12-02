@@ -6,7 +6,7 @@ Too much tech today is locked down, rented out by subscription, or thrown away t
 
 So here is our GitHub page, where you can find all of our projects, completely free and without any ads.
 
-Vute, our fox, is drawn by hand. #NoAIArt
+Vute, our fox, is drawn by hand.
 
 <br>
 
