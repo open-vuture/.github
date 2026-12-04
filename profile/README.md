@@ -15,7 +15,7 @@ Vute, our fox, is drawn by hand.
 <p align="center">
 <b>Get in touch</b>
 <br><br>
-<a href="https://matrix.to/#/@info:matrix.openvuture.com"><img src="assets/links/matrix.png" alt="Matrix" height="32"></a>&nbsp;<a href="https://lemmy.openvuture.com/c/openvuture_hub"><img src="assets/links/lemmy.png" alt="Lemmy" height="32"></a>&nbsp;<a href="https://www.instagram.com/openvuture/"><img src="assets/links/instagram.png" alt="Instagram" height="32"></a>
+<a href="https://matrix.to/#/@info:matrix.openvuture.com"><img src="assets/links/matrix.png" alt="Matrix" height="32"></a>&nbsp;<a href="https://lemmy.openvuture.com/c/openvuture_hub"><img src="assets/links/lemmy.png" alt="Lemmy" height="32"></a>&nbsp;<a href="https://mastodon.openvuture.com/@openvuture"><img src="assets/links/mastodon.png" alt="Mastodon" height="32"></a>&nbsp;<a href="https://pixelfed.openvuture.com/openvuture"><img src="assets/links/pixelfed.png" alt="Pixelfed" height="32"></a>&nbsp;<a href="https://www.instagram.com/openvuture/"><img src="assets/links/instagram.png" alt="Instagram" height="32"></a>
 </p>
 
 <br>
